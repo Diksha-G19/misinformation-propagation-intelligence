@@ -1,0 +1,13 @@
+metric,class_a,class_b,events_checked,class_a_higher,class_b_higher,equal_medians
+average_branching_factor,false,unverified,4,0,4,0
+average_branching_factor,non-rumour,true,6,1,4,1
+average_branching_factor,non-rumour,unverified,6,0,5,1
+cascade_size,non-rumour,true,6,3,2,1
+maximum_breadth,non-rumour,unverified,6,1,2,3
+observed_response_time_minutes,false,unverified,4,4,0,0
+observed_response_time_minutes,non-rumour,true,5,4,1,0
+observed_response_time_minutes,non-rumour,unverified,6,6,0,0
+observed_thread_duration_hours,non-rumour,false,4,3,1,0
+observed_thread_duration_hours,non-rumour,true,5,5,0,0
+observed_thread_duration_hours,non-rumour,unverified,6,5,1,0
+propagation_depth,non-rumour,true,6,1,1,4

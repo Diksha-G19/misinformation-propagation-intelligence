@@ -1,0 +1,44 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+data/raw/
+
+# Large processed datasets
+data/processed/
+
+# Trained model files
+models/
+*.pkl
+*.joblib
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.idea/
+
+# Keep research visualizations and selected results
+# outputs/ is intentionally NOT ignored

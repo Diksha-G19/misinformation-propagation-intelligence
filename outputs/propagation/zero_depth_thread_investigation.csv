@@ -1,0 +1,8 @@
+thread_id,event,veracity_label,reaction_count,edge_count,reachable_reactions,unreachable_reactions,graph_components
+580327418084364288,germanwings-crash-all-rnr-threads,non-rumour,1,0,0,1,2
+580343941825953792,germanwings-crash-all-rnr-threads,non-rumour,1,0,0,1,2
+529676682622664704,prince-toronto-all-rnr-threads,false,2,0,0,2,3
+576819925005680640,putinmissing-all-rnr-threads,unverified,2,0,0,2,3
+576777317474652160,putinmissing-all-rnr-threads,non-rumour,2,0,0,2,3
+577269239779893248,putinmissing-all-rnr-threads,non-rumour,6,5,0,6,2
+544354175900196864,sydneysiege-all-rnr-threads,true,1,0,0,1,2

@@ -1,0 +1,65 @@
+metric,class_a,class_b,event,n_class_a,n_class_b,median_a,median_b,direction
+average_branching_factor,non-rumour,unverified,charliehebdo-all-rnr-threads,1621,149,3.0,4.0,class_b higher
+average_branching_factor,non-rumour,unverified,ferguson-all-rnr-threads,859,266,3.0,3.1833333333333336,class_b higher
+average_branching_factor,non-rumour,unverified,germanwings-crash-all-rnr-threads,230,33,2.6666666666666665,3.2857142857142856,class_b higher
+average_branching_factor,non-rumour,unverified,ottawashooting-all-rnr-threads,420,69,3.0,4.0,class_b higher
+average_branching_factor,non-rumour,unverified,putinmissing-all-rnr-threads,112,117,1.0,1.0,equal
+average_branching_factor,non-rumour,unverified,sydneysiege-all-rnr-threads,699,54,3.0,3.583333333333333,class_b higher
+average_branching_factor,false,unverified,charliehebdo-all-rnr-threads,116,149,3.375,4.0,class_b higher
+average_branching_factor,false,unverified,germanwings-crash-all-rnr-threads,111,33,2.0,3.2857142857142856,class_b higher
+average_branching_factor,false,unverified,ottawashooting-all-rnr-threads,72,69,3.5,4.0,class_b higher
+average_branching_factor,false,unverified,sydneysiege-all-rnr-threads,86,54,3.0,3.583333333333333,class_b higher
+average_branching_factor,non-rumour,true,charliehebdo-all-rnr-threads,1621,193,3.0,3.6666666666666665,class_b higher
+average_branching_factor,non-rumour,true,ferguson-all-rnr-threads,859,10,3.0,3.55,class_b higher
+average_branching_factor,non-rumour,true,germanwings-crash-all-rnr-threads,230,94,2.6666666666666665,2.3333333333333335,class_a higher
+average_branching_factor,non-rumour,true,gurlitt-all-rnr-threads,77,59,0.0,0.0,equal
+average_branching_factor,non-rumour,true,ottawashooting-all-rnr-threads,420,329,3.0,3.6666666666666665,class_b higher
+average_branching_factor,non-rumour,true,sydneysiege-all-rnr-threads,699,382,3.0,3.2111111111111112,class_b higher
+cascade_size,non-rumour,true,charliehebdo-all-rnr-threads,1621,193,16.0,12.0,class_a higher
+cascade_size,non-rumour,true,ferguson-all-rnr-threads,859,10,14.0,17.0,class_b higher
+cascade_size,non-rumour,true,germanwings-crash-all-rnr-threads,230,94,6.0,5.5,class_a higher
+cascade_size,non-rumour,true,gurlitt-all-rnr-threads,77,59,1.0,1.0,equal
+cascade_size,non-rumour,true,ottawashooting-all-rnr-threads,420,329,11.0,12.0,class_b higher
+cascade_size,non-rumour,true,sydneysiege-all-rnr-threads,699,382,19.0,15.0,class_a higher
+maximum_breadth,non-rumour,unverified,charliehebdo-all-rnr-threads,1621,149,9.0,9.0,equal
+maximum_breadth,non-rumour,unverified,ferguson-all-rnr-threads,859,266,9.0,10.0,class_b higher
+maximum_breadth,non-rumour,unverified,germanwings-crash-all-rnr-threads,230,33,4.0,7.0,class_b higher
+maximum_breadth,non-rumour,unverified,ottawashooting-all-rnr-threads,420,69,8.0,8.0,equal
+maximum_breadth,non-rumour,unverified,putinmissing-all-rnr-threads,112,117,1.0,1.0,equal
+maximum_breadth,non-rumour,unverified,sydneysiege-all-rnr-threads,699,54,11.0,10.0,class_a higher
+observed_response_time_minutes,non-rumour,true,charliehebdo-all-rnr-threads,1555,186,2.6,1.4166666666666667,class_a higher
+observed_response_time_minutes,non-rumour,true,ferguson-all-rnr-threads,753,10,3.0,1.4916666666666667,class_a higher
+observed_response_time_minutes,non-rumour,true,germanwings-crash-all-rnr-threads,202,85,2.7666666666666666,2.933333333333333,class_b higher
+observed_response_time_minutes,non-rumour,true,ottawashooting-all-rnr-threads,400,318,1.7916666666666667,1.5916666666666668,class_a higher
+observed_response_time_minutes,non-rumour,true,sydneysiege-all-rnr-threads,673,364,1.7833333333333334,1.3666666666666667,class_a higher
+observed_response_time_minutes,non-rumour,unverified,charliehebdo-all-rnr-threads,1555,147,2.6,1.1166666666666667,class_a higher
+observed_response_time_minutes,non-rumour,unverified,ferguson-all-rnr-threads,753,241,3.0,1.9166666666666667,class_a higher
+observed_response_time_minutes,non-rumour,unverified,germanwings-crash-all-rnr-threads,202,31,2.7666666666666666,2.15,class_a higher
+observed_response_time_minutes,non-rumour,unverified,ottawashooting-all-rnr-threads,400,69,1.7916666666666667,1.35,class_a higher
+observed_response_time_minutes,non-rumour,unverified,putinmissing-all-rnr-threads,62,72,8.95,6.5,class_a higher
+observed_response_time_minutes,non-rumour,unverified,sydneysiege-all-rnr-threads,673,52,1.7833333333333334,1.1083333333333334,class_a higher
+observed_response_time_minutes,false,unverified,charliehebdo-all-rnr-threads,114,147,2.033333333333333,1.1166666666666667,class_a higher
+observed_response_time_minutes,false,unverified,germanwings-crash-all-rnr-threads,86,31,3.458333333333333,2.15,class_a higher
+observed_response_time_minutes,false,unverified,ottawashooting-all-rnr-threads,70,69,1.8666666666666667,1.35,class_a higher
+observed_response_time_minutes,false,unverified,sydneysiege-all-rnr-threads,84,52,1.3416666666666668,1.1083333333333334,class_a higher
+observed_thread_duration_hours,non-rumour,true,charliehebdo-all-rnr-threads,1555,186,5.87,1.6669444444444443,class_a higher
+observed_thread_duration_hours,non-rumour,true,ferguson-all-rnr-threads,753,10,7.948888888888889,1.6541666666666668,class_a higher
+observed_thread_duration_hours,non-rumour,true,germanwings-crash-all-rnr-threads,202,85,2.1748611111111114,1.8286111111111112,class_a higher
+observed_thread_duration_hours,non-rumour,true,ottawashooting-all-rnr-threads,400,318,2.597361111111111,1.7558333333333334,class_a higher
+observed_thread_duration_hours,non-rumour,true,sydneysiege-all-rnr-threads,673,364,3.178888888888889,2.1886111111111113,class_a higher
+observed_thread_duration_hours,non-rumour,unverified,charliehebdo-all-rnr-threads,1555,147,5.87,1.7469444444444444,class_a higher
+observed_thread_duration_hours,non-rumour,unverified,ferguson-all-rnr-threads,753,241,7.948888888888889,4.3925,class_a higher
+observed_thread_duration_hours,non-rumour,unverified,germanwings-crash-all-rnr-threads,202,31,2.1748611111111114,4.908611111111111,class_b higher
+observed_thread_duration_hours,non-rumour,unverified,ottawashooting-all-rnr-threads,400,69,2.597361111111111,1.9097222222222223,class_a higher
+observed_thread_duration_hours,non-rumour,unverified,putinmissing-all-rnr-threads,62,72,2.2080555555555557,1.6404166666666666,class_a higher
+observed_thread_duration_hours,non-rumour,unverified,sydneysiege-all-rnr-threads,673,52,3.178888888888889,1.8290277777777777,class_a higher
+observed_thread_duration_hours,non-rumour,false,charliehebdo-all-rnr-threads,1555,114,5.87,2.867638888888889,class_a higher
+observed_thread_duration_hours,non-rumour,false,germanwings-crash-all-rnr-threads,202,86,2.1748611111111114,3.3915277777777777,class_b higher
+observed_thread_duration_hours,non-rumour,false,ottawashooting-all-rnr-threads,400,70,2.597361111111111,1.4516666666666667,class_a higher
+observed_thread_duration_hours,non-rumour,false,sydneysiege-all-rnr-threads,673,84,3.178888888888889,2.2370833333333335,class_a higher
+propagation_depth,non-rumour,true,charliehebdo-all-rnr-threads,1621,193,2.0,2.0,equal
+propagation_depth,non-rumour,true,ferguson-all-rnr-threads,859,10,2.0,3.0,class_b higher
+propagation_depth,non-rumour,true,germanwings-crash-all-rnr-threads,230,94,1.0,1.0,equal
+propagation_depth,non-rumour,true,gurlitt-all-rnr-threads,77,59,0.0,0.0,equal
+propagation_depth,non-rumour,true,ottawashooting-all-rnr-threads,420,329,2.0,2.0,equal
+propagation_depth,non-rumour,true,sydneysiege-all-rnr-threads,699,382,3.0,2.0,class_a higher

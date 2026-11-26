@@ -1,0 +1,10 @@
+event,available_classes,classes_with_10_or_more,total_threads,eligible_for_multi_class_analysis
+charliehebdo-all-rnr-threads,4,4,2079,True
+ebola-essien-all-rnr-threads,1,1,14,False
+ferguson-all-rnr-threads,4,3,1143,True
+germanwings-crash-all-rnr-threads,4,4,468,True
+gurlitt-all-rnr-threads,3,2,138,True
+ottawashooting-all-rnr-threads,4,4,890,True
+prince-toronto-all-rnr-threads,3,1,233,False
+putinmissing-all-rnr-threads,3,2,238,True
+sydneysiege-all-rnr-threads,4,4,1221,True

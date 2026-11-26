@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,weighted_f1,training_samples,testing_samples,vocabulary_size
+Logistic Regression,0.8101167315175097,0.7487428893836916,0.8136713708497738,5139,1285,13484

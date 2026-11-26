@@ -1,0 +1,37 @@
+
+PHEME DATASET EDA REPORT
+
+Total events: 9
+Total threads: 6425
+Total posts: 105354
+Total propagation edges: 95074
+
+Missing text: 0
+Empty text: 0
+
+Duplicate post IDs: 772
+
+Posts missing from graph:
+3731
+
+Graph nodes missing from posts:
+1
+
+Veracity distribution:
+veracity_label
+non-rumour    4022
+true          1067
+unverified     573
+false          393
+unknown        370
+
+Post type distribution:
+post_type
+reaction    98929
+source       6425
+
+Average propagation depth:
+3.21
+
+Average cascade size:
+16.40
