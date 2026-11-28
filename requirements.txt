@@ -5,3 +5,10 @@ matplotlib
 seaborn
 scikit-learn
 tqdm
+
+# Model loading
+joblib
+
+# Interactive application
+streamlit
+plotly
