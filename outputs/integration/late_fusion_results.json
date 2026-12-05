@@ -1,0 +1,34 @@
+{
+    "model": "Late Fusion: Linear SVM + XGBoost + Logistic Regression",
+    "accuracy": 0.8,
+    "macro_f1": 0.7458964685515748,
+    "training_samples": 5139,
+    "testing_samples": 1285,
+    "oof_folds": 5,
+    "text_features": "Existing tuned SVM",
+    "graph_features": [
+        "cascade_size",
+        "reaction_count",
+        "edge_count",
+        "reachable_post_count",
+        "disconnected_post_count",
+        "reachable_reaction_count",
+        "propagation_depth",
+        "maximum_breadth",
+        "average_branching_factor",
+        "observed_response_time_minutes",
+        "observed_thread_duration_hours",
+        "reachable_response_time_minutes",
+        "reachable_cascade_duration_hours",
+        "max_betweenness_centrality",
+        "max_pagerank",
+        "max_out_degree_centrality"
+    ],
+    "fusion_features": 8,
+    "classes": [
+        "false",
+        "non-rumour",
+        "true",
+        "unverified"
+    ]
+}

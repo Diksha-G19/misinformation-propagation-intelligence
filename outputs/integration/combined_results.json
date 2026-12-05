@@ -1,0 +1,10 @@
+{
+    "model": "Combined TF-IDF + Graph Linear SVM",
+    "accuracy": 0.8319066147859923,
+    "macro_f1": 0.7585812073434165,
+    "training_samples": 5139,
+    "testing_samples": 1285,
+    "text_features": 13484,
+    "graph_features": 16,
+    "transformed_graph_features": 20
+}
